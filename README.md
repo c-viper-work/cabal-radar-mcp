@@ -1,5 +1,7 @@
 # cabal-radar-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-c-viper-work-cabal-radar-mcp-549d9c44/badge.svg)](https://www.tensorblock.co/mcp/servers/github-c-viper-work-cabal-radar-mcp-549d9c44)
+
 **Solana & Base token risk intelligence for MCP assistants and the terminal.** Zero external runtime dependencies. Open-source Node.js ESM. Built by [c-viper-work](https://github.com/c-viper-work).
 
 Inspect Solana mint/freeze authorities, Token-2022 controls, holder-account concentration, early acquisition coordination, Jito tips and mother-wallet funding clusters. Inspect Base ERC20 metadata, dangerous bytecode patterns, earliest observed Transfer concentration and transfer restrictions. Activate local Pro with an on-chain payment receipt; no central license server, private keys or wallet connection.
